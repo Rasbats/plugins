@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- https://ci.appveyor.com/project/Rasbats/uktides-pi/builds/55231486 -->
+<plugin version="1">
+  <name> UKTides </name>
+  <version> v2.8.0 </version>
+  <release> 0 </release>
+  <summary> Show UK tidal heights for LW/HW </summary>
+
+  <api-version> 1.18 </api-version>
+  <open-source> yes </open-source>
+  <author> Mike Rossiter </author>
+  <source> https://github.com/Rasbats/uktides_pi </source>
+  <info-url> https://opencpn.org/OpenCPN/plugins/uktides.html </info-url>
+
+  <description> Show UK Tides (HW/LW) at over 600 ports.
+ </description>
+
+  <target>msvc-64</target>
+  <target-version>10</target-version>
+  <target-arch>x86</target-arch>
+  <tarball-url> https://dl.cloudsmith.io/public/opencpn/uktides-prod/raw/names/UKTides-v2.8.0-msvc-64-10-tarball/versions/v2.8.0/UKTides-v2.8.0_msvc-64-10-x86.tar.gz </tarball-url>
+  <tarball-checksum> 4f67ba82aa080bd9feb42e84f34d0566d920b6fbdb43bc3aca8082cbb67d51eb </tarball-checksum>
+</plugin>
