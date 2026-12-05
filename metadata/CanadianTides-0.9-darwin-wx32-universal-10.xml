@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- https://circleci.com/gh/Rasbats/CanadianTides_pi/1025 -->
+<plugin version="1">
+  <name> CanadianTides </name>
+  <version> 0.9.9+1025.3fea7db </version>
+  <release> 0 </release>
+  <summary> Show Canadian tidal heights for LW/HW </summary>
+
+  <api-version> 1.18 </api-version>
+  <open-source> yes </open-source>
+  <author> Mike Rossiter </author>
+  <source> https://github.com/Rasbats/CanadianTides_pi </source>
+  <info-url> https://opencpn.org/OpenCPN/plugins/CanadianTides.html </info-url>
+
+  <description> Show Canadian Tides (HW/LW) at over 600 ports.
+ </description>
+
+  <target>darwin-wx32</target>
+  <target-version>10</target-version>
+  <target-arch>arm64;x86_64</target-arch>
+  <tarball-url> https://dl.cloudsmith.io/public/opencpn/canadiantides-alpha/raw/names/CanadianTides-0.9-darwin-wx32-universal-10-tarball/versions/0.9.9+1025.3fea7db/CanadianTides-0.9.9+1025.3fea7db_darwin-wx32-10-arm64-x86_64.tar.gz </tarball-url>
+  <tarball-checksum> eee6dfc35eac91d881f94c12d2e754703a221bdcd3573947f56b1610af53b735 </tarball-checksum>
+</plugin>
