@@ -2,7 +2,7 @@
 <!--  -->
 <plugin version="1">
   <name> CanadianTides </name>
-  <version> 0.9.9+1028.3fea7db </version>
+  <version> 0.9.9+1043.13eba36 </version>
   <release> 0 </release>
   <summary> Show Canadian tidal heights for LW/HW </summary>
 
@@ -18,6 +18,6 @@
   <target>debian-arm64</target>
   <target-version>12</target-version>
   <target-arch>arm64</target-arch>
-  <tarball-url> https://dl.cloudsmith.io/public/opencpn/canadiantides-alpha/raw/names/CanadianTides-0.9-debian-arm64-A64-12-tarball/versions/0.9.9+1028.3fea7db/CanadianTides-0.9.9+1028.3fea7db_debian-arm64-12-arm64.tar.gz </tarball-url>
-  <tarball-checksum> 8af2eb5e7cd7e47aac117e8f8725013bbc35233f176e0df773fb82af90e4149d </tarball-checksum>
+  <tarball-url> https://dl.cloudsmith.io/public/opencpn/canadiantides-alpha/raw/names/CanadianTides-0.9-debian-arm64-A64-12-tarball/versions/0.9.9+1043.13eba36/CanadianTides-0.9.9+1043.13eba36_debian-arm64-12-arm64.tar.gz </tarball-url>
+  <tarball-checksum> 3b8183d8ca640a85fa646b3fd58c01bf280c7045c715b5915842f85ef2b1fa2f </tarball-checksum>
 </plugin>
