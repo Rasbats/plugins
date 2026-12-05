@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<!-- https://ci.appveyor.com/project/Rasbats/photolayer-pi/builds/55230761 -->
+<!-- https://ci.appveyor.com/project/Rasbats/photolayer-pi-2n8js/builds/55230762 -->
 <plugin version="1">
   <name> photolayer </name>
   <version> v4.8.0 </version>
@@ -18,5 +18,5 @@
   <target-version>10</target-version>
   <target-arch>x86</target-arch>
   <tarball-url> https://dl.cloudsmith.io/public/opencpn/photolayer-prod/raw/names/photolayer-v4.8.0-msvc-64-10-tarball/versions/v4.8.0/photolayer-v4.8.0_msvc-64-10-x86.tar.gz </tarball-url>
-  <tarball-checksum> 1b8538fc87f641c9642b33acf90c9fee62af5a5771650085331e1dede24f9549 </tarball-checksum>
+  <tarball-checksum> d1cc24a6e1763e6859e1e33b6f0566ad42894f05e221463808d4c9b19109747a </tarball-checksum>
 </plugin>
