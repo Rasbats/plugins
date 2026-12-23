@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<!-- https://circleci.com/gh/Rasbats/shipdriver_pi/12838 -->
+<!-- https://circleci.com/gh/Rasbats/shipdriver_pi/12881 -->
 <plugin version="1">
   <name> ShipDriver </name>
-  <version> 3.6.0+12838.e765746 </version>
+  <version> 3.6.0+12881.3fb336a </version>
   <release> 0 </release>
   <summary> Simulate ship movements </summary>
 
@@ -21,6 +21,6 @@ data from itself. This can be replayed to simulate collision situations.
   <target>android-arm64</target>
   <target-version>16</target-version>
   <target-arch>arm64</target-arch>
-  <tarball-url> https://dl.cloudsmith.io/public/opencpn/shipdriver-alpha/raw/names/ShipDriver-3.6-android-arm64-A64-16-tarball/versions/3.6.0+12838.e765746/ShipDriver-3.6.0+12838.e765746_android-arm64-16-arm64.tar.gz </tarball-url>
-  <tarball-checksum> 4208d0191675c88be33b249c3bb67fa532da33e0a9501fbf0a00c9fecd042fee </tarball-checksum>
+  <tarball-url> https://dl.cloudsmith.io/public/opencpn/shipdriver-alpha/raw/names/ShipDriver-3.6-android-arm64-A64-16-tarball/versions/3.6.0+12881.3fb336a/ShipDriver-3.6.0+12881.3fb336a_android-arm64-16-arm64.tar.gz </tarball-url>
+  <tarball-checksum> fbe41f345d2395071a87d3ccfdf26184f8c78646f1dc26e78a8a8f2cb2dc0833 </tarball-checksum>
 </plugin>
