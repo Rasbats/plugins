@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<!-- https://circleci.com/gh/Rasbats/shipdriver_pi/12460 -->
+<!-- https://circleci.com/gh/Rasbats/shipdriver_pi/12477 -->
 <plugin version="1">
   <name> ShipDriver </name>
-  <version> 3.5.2+12460.bae99f7 </version>
+  <version> 3.5.2+12477.3ec88ce </version>
   <release> 0 </release>
   <summary> Simulate ship movements </summary>
 
@@ -21,6 +21,6 @@ data from itself. This can be replayed to simulate collision situations.
   <target>flatpak-aarch64</target>
   <target-version>25.08</target-version>
   <target-arch>aarch64</target-arch>
-  <tarball-url> https://dl.cloudsmith.io/public/opencpn/shipdriver-alpha/raw/names/ShipDriver-3.5-flatpak-aarch64-A64-25.08-tarball/versions/3.5.2+12460.bae99f7/ShipDriver-3.5.2+12460.bae99f7_flatpak-aarch64-25.08-aarch64.tar.gz </tarball-url>
-  <tarball-checksum> e5a2db7115dc7e5d1aaad02ec70b11d48feceaf4d3aa1d9a675932cf2bf336f1 </tarball-checksum>
+  <tarball-url> https://dl.cloudsmith.io/public/opencpn/shipdriver-alpha/raw/names/ShipDriver-3.5-flatpak-aarch64-A64-25.08-tarball/versions/3.5.2+12477.3ec88ce/ShipDriver-3.5.2+12477.3ec88ce_flatpak-aarch64-25.08-aarch64.tar.gz </tarball-url>
+  <tarball-checksum> 3e0ca9e5045df73adb6eac6fb91f7b74901b07ab5b8f72fdd48bbc68922525c7 </tarball-checksum>
 </plugin>
