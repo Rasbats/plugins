@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<!-- https://circleci.com/gh/Rasbats/shipdriver_pi/12567 -->
+<!-- https://circleci.com/gh/Rasbats/shipdriver_pi/12586 -->
 <plugin version="1">
   <name> ShipDriver </name>
-  <version> 3.6.0+12567.29ef5ad </version>
+  <version> 3.6.0+12586.a3b778e </version>
   <release> 0 </release>
   <summary> Simulate ship movements </summary>
 
@@ -21,6 +21,6 @@ data from itself. This can be replayed to simulate collision situations.
   <target>darwin-wx32</target>
   <target-version>10</target-version>
   <target-arch>arm64;x86_64</target-arch>
-  <tarball-url> https://dl.cloudsmith.io/public/opencpn/shipdriver-alpha/raw/names/ShipDriver-3.6-darwin-wx32-universal-10-tarball/versions/3.6.0+12567.29ef5ad/ShipDriver-3.6.0+12567.29ef5ad_darwin-wx32-10-arm64-x86_64.tar.gz </tarball-url>
-  <tarball-checksum> 429ceee744360fde5169145df2eea356d65d12074482ac324b89c1f89baa760d </tarball-checksum>
+  <tarball-url> https://dl.cloudsmith.io/public/opencpn/shipdriver-alpha/raw/names/ShipDriver-3.6-darwin-wx32-universal-10-tarball/versions/3.6.0+12586.a3b778e/ShipDriver-3.6.0+12586.a3b778e_darwin-wx32-10-arm64-x86_64.tar.gz </tarball-url>
+  <tarball-checksum> 074e975b1118a09f8e349ae6bec20a257393378878f73c54886af3e24dd9f83f </tarball-checksum>
 </plugin>
