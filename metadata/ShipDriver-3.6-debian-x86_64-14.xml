@@ -2,7 +2,7 @@
 <!--  -->
 <plugin version="1">
   <name> ShipDriver </name>
-  <version> 3.6.0+12961.7db5ae6 </version>
+  <version> 3.6.0+12948.7db5ae6 </version>
   <release> 0 </release>
   <summary> Simulate ship movements </summary>
 
@@ -21,6 +21,6 @@ data from itself. This can be replayed to simulate collision situations.
   <target>debian-x86_64</target>
   <target-version>14</target-version>
   <target-arch>x86_64</target-arch>
-  <tarball-url> https://dl.cloudsmith.io/public/opencpn/shipdriver-alpha/raw/names/ShipDriver-3.6-debian-x86_64-14-tarball/versions/3.6.0+12961.7db5ae6/ShipDriver-3.6.0+12961.7db5ae6_debian-x86_64-14-x86_64.tar.gz </tarball-url>
-  <tarball-checksum> 2e727b4492ecb2e05b205138a9f5d4359c3fb181e2116137e3bbf503fa0f5f6f </tarball-checksum>
+  <tarball-url> https://dl.cloudsmith.io/public/opencpn/shipdriver-alpha/raw/names/ShipDriver-3.6-debian-x86_64-14-tarball/versions/3.6.0+12948.7db5ae6/ShipDriver-3.6.0+12948.7db5ae6_debian-x86_64-14-x86_64.tar.gz </tarball-url>
+  <tarball-checksum> 7d7c0fcd03402b2ccfa04a8a89512aa9d1a1f7d960ca955d30e83754dd21e7b5 </tarball-checksum>
 </plugin>
