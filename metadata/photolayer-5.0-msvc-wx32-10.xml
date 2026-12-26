@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<!-- https://ci.appveyor.com/project/Rasbats/photolayer-pi-2n8js/builds/55345346 -->
+<!-- https://ci.appveyor.com/project/Rasbats/photolayer-pi/builds/55345374 -->
 <plugin version="1">
   <name> photolayer </name>
-  <version> 5.0.0+102.7981976 </version>
+  <version> 5.0.0+567.ca40f94 </version>
   <release> 0 </release>
   <summary> Display geotiff files with transparency </summary>
 
@@ -17,6 +17,6 @@
   <target>msvc-wx32</target>
   <target-version>10</target-version>
   <target-arch>x86</target-arch>
-  <tarball-url> https://dl.cloudsmith.io/public/opencpn/photolayer-alpha/raw/names/photolayer-5.0-msvc-wx32-10-tarball/versions/5.0.0+102.7981976/photolayer-5.0.0+102.7981976_msvc-wx32-10-x86.tar.gz </tarball-url>
-  <tarball-checksum> f35ad6bb72febc8fee1e86e89a7676496238b541e3f2af3f4dc316506bba0b44 </tarball-checksum>
+  <tarball-url> https://dl.cloudsmith.io/public/opencpn/photolayer-alpha/raw/names/photolayer-5.0-msvc-wx32-10-tarball/versions/5.0.0+567.ca40f94/photolayer-5.0.0+567.ca40f94_msvc-wx32-10-x86.tar.gz </tarball-url>
+  <tarball-checksum> 9257e56cb062914d9063c194106b134415d8fb3d2278e8a2c8a20dec8365783b </tarball-checksum>
 </plugin>
