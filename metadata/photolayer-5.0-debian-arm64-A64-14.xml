@@ -2,7 +2,7 @@
 <!--  -->
 <plugin version="1">
   <name> photolayer </name>
-  <version> 5.0.0+5718.d17da00 </version>
+  <version> 5.0.0+5727.02cb0d1 </version>
   <release> 0 </release>
   <summary> Display geotiff files with transparency </summary>
 
@@ -17,6 +17,6 @@
   <target>debian-arm64</target>
   <target-version>14</target-version>
   <target-arch>arm64</target-arch>
-  <tarball-url> https://dl.cloudsmith.io/public/opencpn/photolayer-alpha/raw/names/photolayer-5.0-debian-arm64-A64-14-tarball/versions/5.0.0+5718.d17da00/photolayer-5.0.0+5718.d17da00_debian-arm64-14-arm64.tar.gz </tarball-url>
-  <tarball-checksum> 3890d59a60d26ad25a11381d897229614dbfd662f0f58c0821e98ca51b79b6ec </tarball-checksum>
+  <tarball-url> https://dl.cloudsmith.io/public/opencpn/photolayer-alpha/raw/names/photolayer-5.0-debian-arm64-A64-14-tarball/versions/5.0.0+5727.02cb0d1/photolayer-5.0.0+5727.02cb0d1_debian-arm64-14-arm64.tar.gz </tarball-url>
+  <tarball-checksum> e4851bdcdf04966682c557efa91c1a12cb5fbf929fdbd884419b88bd0c9ecbb8 </tarball-checksum>
 </plugin>
