@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<!-- https://circleci.com/gh/Rasbats/photolayer_pi/5629 -->
+<!-- https://circleci.com/gh/Rasbats/photolayer_pi/5649 -->
 <plugin version="1">
   <name> photolayer </name>
-  <version> 5.0.0+5629.e8756fe </version>
+  <version> 5.0.0+5649.c9972c4 </version>
   <release> 0 </release>
   <summary> Display geotiff files with transparency </summary>
 
@@ -17,6 +17,6 @@
   <target>darwin-wx32</target>
   <target-version>10</target-version>
   <target-arch>arm64;x86_64</target-arch>
-  <tarball-url> https://dl.cloudsmith.io/public/opencpn/photolayer-alpha/raw/names/photolayer-5.0-darwin-wx32-universal-10-tarball/versions/5.0.0+5629.e8756fe/photolayer-5.0.0+5629.e8756fe_darwin-wx32-10-arm64-x86_64.tar.gz </tarball-url>
-  <tarball-checksum> 550a26de5ad85486cd2a7dae30c344cf1aaae427bf2a38b3374e5a49e809b293 </tarball-checksum>
+  <tarball-url> https://dl.cloudsmith.io/public/opencpn/photolayer-alpha/raw/names/photolayer-5.0-darwin-wx32-universal-10-tarball/versions/5.0.0+5649.c9972c4/photolayer-5.0.0+5649.c9972c4_darwin-wx32-10-arm64-x86_64.tar.gz </tarball-url>
+  <tarball-checksum> 77c242a78360471a66d6cf0f17e25b38eb6681644a1e2092b07c4dc79b1acd93 </tarball-checksum>
 </plugin>
