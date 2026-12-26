@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<!-- https://circleci.com/gh/Rasbats/photolayer_pi/5661 -->
+<!-- https://circleci.com/gh/Rasbats/photolayer_pi/5682 -->
 <plugin version="1">
   <name> photolayer </name>
-  <version> 5.0.0+5661.32a5ab9 </version>
+  <version> 5.0.0+5682.39ef8c5 </version>
   <release> 0 </release>
   <summary> Display geotiff files with transparency </summary>
 
@@ -17,6 +17,6 @@
   <target>flatpak-x86_64</target>
   <target-version>24.08</target-version>
   <target-arch>x86_64</target-arch>
-  <tarball-url> https://dl.cloudsmith.io/public/opencpn/photolayer-alpha/raw/names/photolayer-5.0-flatpak-x86_64-24.08-tarball/versions/5.0.0+5661.32a5ab9/photolayer-5.0.0+5661.32a5ab9_flatpak-x86_64-24.08-x86_64.tar.gz </tarball-url>
-  <tarball-checksum> fc6216871c131c30ada8b87031ad3eb140c5ed379fd0e1fe1e95112b2e645a2f </tarball-checksum>
+  <tarball-url> https://dl.cloudsmith.io/public/opencpn/photolayer-alpha/raw/names/photolayer-5.0-flatpak-x86_64-24.08-tarball/versions/5.0.0+5682.39ef8c5/photolayer-5.0.0+5682.39ef8c5_flatpak-x86_64-24.08-x86_64.tar.gz </tarball-url>
+  <tarball-checksum> e1c202f10efc9079266ac1c9040292f35a1c01acae430844cdf4b30e06aa915c </tarball-checksum>
 </plugin>
