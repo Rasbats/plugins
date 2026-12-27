@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<!-- https://ci.appveyor.com/project/Rasbats/shipdriver-pi/builds/55349894 -->
+<!-- https://ci.appveyor.com/project/Rasbats/shipdriver-pi/builds/55349922 -->
 <plugin version="1">
   <name> ShipDriver </name>
-  <version> 3.6.0+1741.ebc1108 </version>
+  <version> 3.6.0+1742.5284b7c </version>
   <release> 0 </release>
   <summary> Simulate ship movements </summary>
 
@@ -21,6 +21,6 @@ data from itself. This can be replayed to simulate collision situations.
   <target>msvc-64</target>
   <target-version>10</target-version>
   <target-arch>x86</target-arch>
-  <tarball-url> https://dl.cloudsmith.io/public/opencpn/shipdriver-alpha/raw/names/ShipDriver-3.6-msvc-64-10-tarball/versions/3.6.0+1741.ebc1108/ShipDriver-3.6.0+1741.ebc1108_msvc-64-10-x86.tar.gz </tarball-url>
-  <tarball-checksum> e9cb393d925729ff84743f81eae58b66c6908621d12d6a4666c9abeb3f61a0fe </tarball-checksum>
+  <tarball-url> https://dl.cloudsmith.io/public/opencpn/shipdriver-alpha/raw/names/ShipDriver-3.6-msvc-64-10-tarball/versions/3.6.0+1742.5284b7c/ShipDriver-3.6.0+1742.5284b7c_msvc-64-10-x86.tar.gz </tarball-url>
+  <tarball-checksum> c6ccf202edb14875d639e85dafa28d6b8f05061e797869c75eca258725c247ac </tarball-checksum>
 </plugin>
