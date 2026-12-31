@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- https://ci.appveyor.com/project/Rasbats/photolayer-pi/builds/55365536 -->
+<plugin version="1">
+  <name> photolayer </name>
+  <version> 5.1.0+578.abbe355 </version>
+  <release> 0 </release>
+  <summary> Display geotiff files with transparency </summary>
+
+  <api-version> 1.18 </api-version>
+  <open-source> yes </open-source>
+  <author> Mike Rossiter </author>
+  <source> https://github.com/Rasbats/photolayer_pi </source>
+  <info-url> https://opencpn.org/OpenCPN/plugins/photolayer.html </info-url>
+
+  <description> Display geotiff files with adjustable transparency, as an overlay. </description>
+
+  <target>msvc-wx32</target>
+  <target-version>10</target-version>
+  <target-arch>x86</target-arch>
+  <tarball-url> https://dl.cloudsmith.io/public/opencpn/photolayer-alpha/raw/names/photolayer-5.1-msvc-wx32-10-tarball/versions/5.1.0+578.abbe355/photolayer-5.1.0+578.abbe355_msvc-wx32-10-x86.tar.gz </tarball-url>
+  <tarball-checksum> b16fdb7e28c9dc914bed6754cca25ae9ef3d1aac5999f9f17e95020936f0f730 </tarball-checksum>
+</plugin>
