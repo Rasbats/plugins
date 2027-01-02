@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<!-- https://circleci.com/gh/Rasbats/UKTides_pi/5292 -->
+<!-- https://circleci.com/gh/Rasbats/UKTides_pi/5309 -->
 <plugin version="1">
   <name> UKTides </name>
-  <version> 3.0.0+5292.d6c7ac6 </version>
+  <version> 3.0.0+5309.dcf607d </version>
   <release> 0 </release>
   <summary> Show UK tidal heights for LW/HW </summary>
 
@@ -18,6 +18,6 @@
   <target>flatpak-x86_64</target>
   <target-version>25.08</target-version>
   <target-arch>x86_64</target-arch>
-  <tarball-url> https://dl.cloudsmith.io/public/opencpn/uktides-alpha/raw/names/UKTides-3.0-flatpak-x86_64-25.08-tarball/versions/3.0.0+5292.d6c7ac6/UKTides-3.0.0+5292.d6c7ac6_flatpak-x86_64-25.08-x86_64.tar.gz </tarball-url>
-  <tarball-checksum> c541b889d0ae7574d2dba573076da2ec2cef2da8027a4acb5cc3dac3ba0c9f01 </tarball-checksum>
+  <tarball-url> https://dl.cloudsmith.io/public/opencpn/uktides-alpha/raw/names/UKTides-3.0-flatpak-x86_64-25.08-tarball/versions/3.0.0+5309.dcf607d/UKTides-3.0.0+5309.dcf607d_flatpak-x86_64-25.08-x86_64.tar.gz </tarball-url>
+  <tarball-checksum> 2d4ff249e75479123b5553710a8b96d15407e4abd27d71ed179a0689cce3cbc5 </tarball-checksum>
 </plugin>
