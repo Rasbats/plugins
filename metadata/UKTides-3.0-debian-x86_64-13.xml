@@ -2,7 +2,7 @@
 <!--  -->
 <plugin version="1">
   <name> UKTides </name>
-  <version> 3.0.0+5308.dcf607d </version>
+  <version> 3.0.0+5319.d656b9c </version>
   <release> 0 </release>
   <summary> Show UK tidal heights for LW/HW </summary>
 
@@ -18,6 +18,6 @@
   <target>debian-x86_64</target>
   <target-version>13</target-version>
   <target-arch>x86_64</target-arch>
-  <tarball-url> https://dl.cloudsmith.io/public/opencpn/uktides-alpha/raw/names/UKTides-3.0-debian-x86_64-13-tarball/versions/3.0.0+5308.dcf607d/UKTides-3.0.0+5308.dcf607d_debian-x86_64-13-x86_64.tar.gz </tarball-url>
-  <tarball-checksum> b4715b3f8c1b89f1c124adcba50097f98e27ca2b6b3972e6b975a2417612a998 </tarball-checksum>
+  <tarball-url> https://dl.cloudsmith.io/public/opencpn/uktides-alpha/raw/names/UKTides-3.0-debian-x86_64-13-tarball/versions/3.0.0+5319.d656b9c/UKTides-3.0.0+5319.d656b9c_debian-x86_64-13-x86_64.tar.gz </tarball-url>
+  <tarball-checksum> 5087621164a5f2c298e80f2446a2fe9915b78c1ceedac3512039513e9ef9f1a8 </tarball-checksum>
 </plugin>
